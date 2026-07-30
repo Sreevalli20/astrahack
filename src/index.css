@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #050505;
+    color: #F5F5F0;
+  }
+
+  h1, h2, h3, .editorial-heading {
+    font-family: var(--font-serif);
+  }
+
+  .font-mono-editorial {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Custom Editorial Glow & Utilities */
+.editorial-glow {
+  background: radial-gradient(circle at center, rgba(0, 209, 255, 0.15) 0%, transparent 70%);
+  filter: blur(60px);
+}
+
+.editorial-card {
+  background-color: rgba(245, 245, 240, 0.03);
+  border: 1px solid rgba(245, 245, 240, 0.12);
+  backdrop-filter: blur(8px);
+}
+
+.editorial-card:hover {
+  border-color: rgba(0, 209, 255, 0.35);
+}
+
+.editorial-badge {
+  background-color: rgba(0, 209, 255, 0.1);
+  color: #00D1FF;
+  border: 1px solid rgba(0, 209, 255, 0.3);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(245, 245, 240, 0.2);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00D1FF;
+}

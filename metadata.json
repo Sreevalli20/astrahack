@@ -1,0 +1,6 @@
+{
+  "name": "AstroVerse - AstroLive Cosmic Ecosystem",
+  "description": "AstroVerse by AstroLive: A revolutionary cosmic social network with Synastry Radar, Transit Synchronicity Loop, AI Cosmic Companion, and Live Astrologer Consultations.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
